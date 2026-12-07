@@ -72,6 +72,10 @@ Apartments.com is the largest United States rental-listings marketplace, owned b
 
 Everything profiled for Apartments.com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apartments-com/](https://apis.io/providers/apartments-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Apartments.com API](https://apis.io/apis/apartments-com/apartmentscom-api/) — Digital Feeds Program – a closed, partner‑only API for approved feed vendors. Documentation is limited to support pages without a public spec.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
