@@ -80,8 +80,8 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apartments Com Authentication](https://apis.io/security/apartments-com/apartments-com-authentication/)
-- [Apartments Com Domain Security](https://apis.io/security/apartments-com/apartments-com-domain-security/)
+- [Apartments.com Authentication](https://apis.io/security/apartments-com/apartments-com-authentication/)
+- [Apartments.com Domain Security](https://apis.io/security/apartments-com/apartments-com-domain-security/)
 
 ## Where to find this API
 
@@ -97,7 +97,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 17.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 17.6** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -131,6 +131,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
